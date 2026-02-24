@@ -1,0 +1,28 @@
+body { 
+font-family: Arial; 
+margin: 40px; 
+background: #f4f4f4; 
+} 
+.productos { 
+display: flex; 
+gap: 20px; 
+} 
+.producto { 
+background: white; 
+padding: 15px; 
+border-radius: 10px; 
+width: 150px; 
+text-align: center; 
+box-shadow: 0 0 5px rgba(0,0,0,0.2); 
+} 
+button { 
+padding: 5px 10px; 
+cursor: pointer; 
+background: #007bff; 
+color: white; 
+border: none; 
+border-radius: 5px; 
+} 
+button:hover { 
+background: #0056b3; 
+}
